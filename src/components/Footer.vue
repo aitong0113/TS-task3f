@@ -1,4 +1,8 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+defineOptions({
+  name: 'AppFooter',
+})
+</script>
 
 <template>
   <div class="bg-dark py-5">
@@ -7,8 +11,8 @@
         <img
           class="img-fluid"
           style="width: 3.75rem; height: 3.75rem"
-          src="../assets/images/logo.webp"
-          alt="logo"
+          src="../assets/images/yoga.png"
+          alt="靜心陰瑜伽"
         />
         <ul class="d-flex list-unstyled mb-0 h4">
           <li>
@@ -26,10 +30,10 @@
         class="d-flex flex-column flex-md-row justify-content-between align-items-md-end align-items-start text-white"
       >
         <div class="mb-md-0 mb-1">
-          <p class="mb-0">02-3456-7890</p>
-          <p class="mb-0">plantlife@mail.com</p>
+          <p class="mb-0">02-2345-6789</p>
+          <p class="mb-0">calm@yinyoga.com.tw</p>
         </div>
-        <p class="mb-0">© 2025 植感生活 All Rights Reserved.</p>
+        <p class="mb-0">© 2025 靜心陰瑜伽 All Rights Reserved.</p>
       </div>
     </div>
   </div>

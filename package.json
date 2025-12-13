@@ -20,6 +20,7 @@
   "dependencies": {
     "axios": "^1.12.2",
     "bootstrap": "^5.3.8",
+    "firebase": "^12.6.0",
     "pinia": "^3.0.3",
     "swiper": "^12.0.2",
     "vue": "^3.5.18",
@@ -34,6 +35,7 @@
     "@vue/tsconfig": "^0.7.0",
     "eslint": "^9.31.0",
     "eslint-plugin-vue": "~10.3.0",
+    "gh-pages": "^6.3.0",
     "jiti": "^2.4.2",
     "npm-run-all2": "^8.0.4",
     "openapi-typescript": "^7.9.1",

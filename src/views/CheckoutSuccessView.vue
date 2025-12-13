@@ -13,7 +13,7 @@ import { RouterLink } from 'vue-router'
           <img
             class="img-fluid"
             style="width: 3.75rem; height: 3.75rem"
-            src="../assets/images/logo.webp"
+            src="../assets/images/yoga.png"
             alt="logo"
           />
         </RouterLink>
@@ -34,8 +34,9 @@ import { RouterLink } from 'vue-router'
         z-index: -1;
         min-height: 100vh;
         right: 0;
-        background-image: url(https://images.unsplash.com/photo-1656275537622-7837184a0dcc?q=80&w=1350&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-image: url(https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1350&auto=format&fit=crop);
         background-position: center center;
+        background-size: cover;
       "
     ></div>
   </div>

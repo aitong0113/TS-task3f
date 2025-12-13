@@ -21,8 +21,8 @@ onMounted(() => {
       <img
         class="img-fluid"
         style="width: 3.75rem; height: 3.75rem"
-        src="../assets/images/logo.webp"
-        alt="logo"
+        src="../assets/images/yoga.png"
+        alt="靜心陰瑜伽"
       />
     </RouterLink>
     <button
@@ -38,7 +38,7 @@ onMounted(() => {
     </button>
     <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
       <div class="navbar-nav">
-        <RouterLink class="nav-item nav-link me-4" to="/products">產品列表</RouterLink>
+        <RouterLink class="nav-item nav-link me-4" to="/products">瑜伽選物</RouterLink>
         <RouterLink class="d-md-none nav-item nav-link" to="/cart">購物車</RouterLink>
         <RouterLink class="d-none d-md-block nav-item nav-link" to="/cart"
           ><div className="position-relative">

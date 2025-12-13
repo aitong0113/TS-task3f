@@ -1,0 +1,175 @@
+{
+  "products": [
+    {
+      "id": "yoga-mat-01",
+      "title": "專業防滑瑜伽墊",
+      "category": "瑜伽墊",
+      "content": "採用天然橡膠材質，提供極佳的防滑效果和緩衝保護。雙面防滑紋理設計，適合各種瑜伽體式練習。環保無毒，可生物分解。",
+      "description": "6mm 厚度完美平衡，183cm x 61cm 標準尺寸",
+      "imageUrl": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?q=80&w=800&auto=format&fit=crop",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=800&auto=format&fit=crop"
+      ],
+      "is_enabled": 1,
+      "origin_price": 1800,
+      "price": 1280,
+      "unit": "個",
+      "num": 50
+    },
+    {
+      "id": "yoga-block-01",
+      "title": "軟木瑜伽磚",
+      "category": "瑜伽磚",
+      "content": "100% 天然軟木材質，環保可持續。表面細膩防滑，提供穩定支撐。輕量化設計，方便攜帶。適合初學者和進階練習者。",
+      "description": "23cm x 15cm x 7.5cm 標準尺寸",
+      "imageUrl": "https://images.unsplash.com/photo-1646239646963-b0b9be56d6b5?q=80&w=800&auto=format&fit=crop",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1646239646963-b0b9be56d6b5?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "is_enabled": 1,
+      "origin_price": 680,
+      "price": 480,
+      "unit": "個",
+      "num": 100
+    },
+    {
+      "id": "yoga-strap-01",
+      "title": "純棉瑜伽伸展帶",
+      "category": "瑜伽輔具",
+      "content": "100% 純棉編織，柔軟親膚不傷手。金屬 D 型扣環設計，可調節長度。適合伸展、開肩、開髖等體式輔助練習。",
+      "description": "長度 183cm，寬度 3.8cm",
+      "imageUrl": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?q=80&w=800&auto=format&fit=crop",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1545205597-3d9d02c29597?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=800&auto=format&fit=crop"
+      ],
+      "is_enabled": 1,
+      "origin_price": 380,
+      "price": 280,
+      "unit": "條",
+      "num": 80
+    },
+    {
+      "id": "yoga-bolster-01",
+      "title": "修復瑜伽抱枕",
+      "category": "瑜伽輔具",
+      "content": "高密度記憶棉填充，提供極致舒適支撐。可拆卸純棉外套，可機洗。專為修復瑜伽、陰瑜伽設計，幫助深層放鬆。",
+      "description": "長 66cm，直徑 23cm",
+      "imageUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800",
+        "https://images.unsplash.com/photo-1588286840104-8957b019727f?w=800"
+      ],
+      "is_enabled": 1,
+      "origin_price": 1500,
+      "price": 1180,
+      "unit": "個",
+      "num": 30
+    },
+    {
+      "id": "yoga-towel-01",
+      "title": "速乾瑜伽鋪巾",
+      "category": "瑜伽墊",
+      "content": "超細纖維材質，吸汗速乾。矽膠顆粒止滑設計，遇水更防滑。輕薄便攜，適合熱瑜伽和高溫瑜伽使用。",
+      "description": "183cm x 61cm，重量僅 350g",
+      "imageUrl": "https://images.unsplash.com/photo-1665764586767-e71c79c81f81?q=80&w=800&auto=format&fit=crop",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1665764586767-e71c79c81f81?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1588286840104-8957b019727f?q=80&w=800&auto=format&fit=crop"
+      ],
+      "is_enabled": 1,
+      "origin_price": 680,
+      "price": 520,
+      "unit": "條",
+      "num": 60
+    },
+    {
+      "id": "yoga-wheel-01",
+      "title": "瑜伽輪後彎輔助器",
+      "category": "瑜伽輔具",
+      "content": "ABS 內芯搭配 TPE 軟墊，承重可達 200kg。13 英吋直徑設計，適合後彎、開胸、按摩筋膜。提升脊椎柔軟度和核心力量。",
+      "description": "直徑 33cm，寬度 13cm",
+      "imageUrl": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800",
+        "https://images.unsplash.com/photo-1599447421416-3414500d18a5?w=800"
+      ],
+      "is_enabled": 1,
+      "origin_price": 1200,
+      "price": 880,
+      "unit": "個",
+      "num": 40
+    },
+    {
+      "id": "yoga-bag-01",
+      "title": "時尚瑜伽墊收納袋",
+      "category": "瑜伽服飾配件",
+      "content": "防水尼龍材質，耐磨耐用。可調節肩背帶設計，攜帶舒適。多層收納口袋，可放置水壺、毛巾、手機等物品。",
+      "description": "適合 6-8mm 厚度瑜伽墊",
+      "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800",
+        "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800"
+      ],
+      "is_enabled": 1,
+      "origin_price": 580,
+      "price": 420,
+      "unit": "個",
+      "num": 70
+    },
+    {
+      "id": "yoga-pants-01",
+      "title": "高腰彈力瑜伽褲",
+      "category": "瑜伽服飾配件",
+      "content": "四面彈力面料，自由伸展無束縛。高腰設計修飾腰線，提臀顯瘦。吸濕排汗快乾，親膚透氣。兩側口袋設計，實用美觀。",
+      "description": "尺寸: S / M / L / XL",
+      "imageUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800",
+        "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800"
+      ],
+      "is_enabled": 1,
+      "origin_price": 980,
+      "price": 680,
+      "unit": "件",
+      "num": 120
+    },
+    {
+      "id": "yoga-top-01",
+      "title": "運動內衣背心",
+      "category": "瑜伽服飾配件",
+      "content": "中度支撐設計，適合瑜伽、皮拉提斯等低衝擊運動。可拆式杯墊，胸下彈力帶穩定不移位。網眼拼接透氣，吸濕快乾。",
+      "description": "尺寸: S / M / L",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1682093279549-04f9f3a90e09?q=80&w=800&auto=format&fit=crop",
+      "imagesUrl": [
+        "https://plus.unsplash.com/premium_photo-1682093279549-04f9f3a90e09?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "is_enabled": 1,
+      "origin_price": 880,
+      "price": 620,
+      "unit": "件",
+      "num": 100
+    },
+    {
+      "id": "meditation-cushion-01",
+      "title": "冥想打坐蒲團",
+      "category": "瑜伽輔具",
+      "content": "蕎麥殼填充，透氣舒適不悶熱。符合人體工學高度設計，久坐不累。純棉亞麻外套，可拆卸水洗。適合冥想、靜坐、禪修。",
+      "description": "直徑 33cm，高度 15cm",
+      "imageUrl": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800",
+      "imagesUrl": [
+        "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800",
+        "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800"
+      ],
+      "is_enabled": 1,
+      "origin_price": 1280,
+      "price": 980,
+      "unit": "個",
+      "num": 45
+    }
+  ]
+}

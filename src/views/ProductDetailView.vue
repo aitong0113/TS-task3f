@@ -44,7 +44,7 @@ const getProductDetail = async () => {
   try {
     const res = await apiGetProductDetail(productId.value)
     product.value = res.data.product
-  } catch (error) {
+  } catch {
     alert('取得產品資訊失敗')
   }
 }
@@ -64,7 +64,7 @@ const getProducts = async () => {
   try {
     const res = await apiGetProducts({ category: recommendCategory.value })
     recommend.value = res.data.products
-  } catch (error) {
+  } catch {
     alert('取得產品列表失敗')
   }
 }
@@ -105,10 +105,11 @@ watch(
 )
 
 const handleAddCartItem = async () => {
-  cartStore.addCartItem({
+  await cartStore.addCartItem({
     product_id: productId.value,
     qty: productNum.value,
   })
+  alert(`已加入 ${productNum.value} 個商品到購物車！`)
 }
 </script>
 
@@ -121,9 +122,9 @@ const handleAddCartItem = async () => {
           <ol class="breadcrumb bg-white px-0 mb-0 py-3">
             <li class="breadcrumb-item"><RouterLink class="text-muted" to="/">首頁</RouterLink></li>
             <li class="breadcrumb-item">
-              <RouterLink class="text-muted" to="/products">產品列表</RouterLink>
+              <RouterLink class="text-muted" to="/products">瑜伽選物</RouterLink>
             </li>
-            <li class="breadcrumb-item active" aria-current="page">產品詳細</li>
+            <li class="breadcrumb-item active" aria-current="page">商品詳情</li>
           </ol>
         </nav>
         <div id="carouselExample" class="carousel slide">
@@ -220,7 +221,7 @@ const handleAddCartItem = async () => {
       </div>
     </div>
     <template v-if="recommendProducts.length">
-      <h3 class="fw-bold">你可能會喜歡的植栽</h3>
+      <h3 class="fw-bold">你可能也會喜歡</h3>
       <div ref="swiperContainer" class="swiper mt-4 mb-5">
         <div class="swiper-wrapper">
           <div

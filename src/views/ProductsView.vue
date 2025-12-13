@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 
 import Footer from '@/components/Footer.vue'
 import Navbar from '@/components/Navbar.vue'
@@ -29,7 +29,7 @@ const getProducts = async () => {
     })
     products.value = res.data.products
     pagination.value = res.data.pagination
-  } catch (error) {
+  } catch {
     alert('取得產品列表失敗')
   }
 }
@@ -38,7 +38,7 @@ const getAllProducts = async () => {
   try {
     const res = await apiGetAllProducts()
     allProducts.value = res.data.products
-  } catch (error) {
+  } catch {
     alert('取得所有產品列表失敗')
   }
 }
@@ -46,6 +46,12 @@ const getAllProducts = async () => {
 onMounted(() => {
   getProducts()
   getAllProducts()
+})
+
+// 監聽分類變化，重新取得產品
+watch(selectedCategory, () => {
+  currentPage.value = '1' // 切換分類時重置頁碼
+  getProducts()
 })
 
 const categories = computed(() => {
@@ -72,14 +78,14 @@ const categories = computed(() => {
         bottom: 0;
         left: 0;
         right: 0;
-        background-image: url(https://images.unsplash.com/photo-1656275537622-7837184a0dcc?q=80&w=1350&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-image: url(https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1920&auto=format&fit=crop);
         background-position: center center;
         background-size: cover;
         background-repeat: no-repeat;
         opacity: 0.1;
       "
     ></div>
-    <h2 class="fw-bold">產品列表</h2>
+    <h2 class="fw-bold">瑜伽選物</h2>
   </div>
   <div class="container mt-md-5 mt-3 mb-7">
     <div class="row">
@@ -140,7 +146,7 @@ const categories = computed(() => {
                 style="height: 320px"
                 :src="product.imageUrl"
                 class="card-img-top object-fit-cover rounded-0"
-                alt="琴葉榕"
+                :alt="product.title"
               />
               <button
                 type="button"

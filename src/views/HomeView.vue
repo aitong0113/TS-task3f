@@ -13,21 +13,21 @@ import { RouterLink } from 'vue-router'
         bottom: 0;
         left: 0;
         right: 0;
-        background-image: url(https://images.unsplash.com/photo-1656275537622-7837184a0dcc?q=80&w=1350&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-image: url(https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1920&auto=format&fit=crop);
         background-position: center center;
       "
     ></div>
     <Navbar />
     <img
       class="d-none d-md-block img-fluid"
-      src="https://images.unsplash.com/photo-1656275537622-7837184a0dcc?q=80&w=1350&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      alt="banner-desktop"
+      src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1920&auto=format&fit=crop"
+      alt="陰瑜伽靜心"
     />
     <div class="position-absolute top-0 start-0 bottom-0 end-0">
       <div class="h-100 d-flex flex-column justify-content-center align-items-center text-white">
-        <h2>植感生活</h2>
-        <p class="mb-0">專業挑選的室內植栽，打造你的專屬室內綠洲</p>
-        <RouterLink to="/products" class="btn btn-dark rounded-3 mt-6">來去逛逛</RouterLink>
+        <h2>靜心陰瑜伽</h2>
+        <p class="mb-0">沉浸在柔和的伸展韻律中，深層放鬆身心靈</p>
+        <RouterLink to="/products" class="btn btn-dark rounded-3 mt-6">瑜伽選物</RouterLink>
       </div>
     </div>
   </div>
@@ -37,15 +37,15 @@ import { RouterLink } from 'vue-router'
         <div class="card border-0 mb-4">
           <img
             style="height: 300px"
-            src="https://images.unsplash.com/photo-1616220797246-f01f49dd805d?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=999&auto=format&fit=crop"
             class="card-img-top rounded-0 object-fit-cover"
-            alt="琴葉榕"
+            alt="陰瑜伽基礎課程"
           />
           <div class="card-body text-center">
-            <h4>琴葉榕（Fiddle Leaf Fig）</h4>
+            <h4>陰瑜伽基礎課程</h4>
             <div class="d-flex justify-content-between">
               <p class="card-text text-muted mb-0">
-                想為客廳增添時尚氣場？這棵高挑挺拔的琴葉榕，以其獨特如提琴般的寬大葉片，成為空間中最搶眼的藝術品。它不只是植物，更是能提升居家品味、展現個人風格的設計單品，為您的生活空間注入大器又充滿生機的綠意。
+                初次體驗陰瑜伽的完美入門。透過溫柔的長時間伸展，深入筋膜與結締組織，釋放深層壓力與緊繃。在靜謐的氛圍中，學習如何與身體對話，找回內在的寧靜與平衡。適合所有程度，讓您的身心靈開始一場深度療癒之旅。
               </p>
             </div>
           </div>
@@ -55,16 +55,15 @@ import { RouterLink } from 'vue-router'
         <div class="card border-0 mb-4">
           <img
             style="height: 300px"
-            src="https://images.unsplash.com/photo-1616122236015-b37dc314d875?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            src="https://images.unsplash.com/photo-1545389336-cf090694435e?q=80&w=1064&auto=format&fit=crop"
             class="card-img-top rounded-0 object-fit-cover"
-            alt="橡膠樹"
+            alt="專業瑜伽輔具組"
           />
           <div class="card-body text-center">
-            <h4>橡膠樹（Rubber Plant）</h4>
+            <h4>專業瑜伽輔具組</h4>
             <div class="d-flex justify-content-between">
               <p class="card-text text-muted mb-0">
-                簡約，但不簡單。橡膠樹擁有厚實且帶有光澤的深綠色葉片，外觀沉穩大方，是打造現代簡約居家風格的完美選擇。它高度約在
-                120 - 180 公分，能為空間帶來寧靜感與設計感，是兼具美觀與淨化空氣功能的優質植栽。
+                精選陰瑜伽練習必備輔具。包含天然軟木瑜伽磚、有機棉抱枕、純羊毛毯及防滑瑜伽墊。每件輔具都經過精心設計，提供最舒適的支撐，讓您在長時間的體式停留中，能夠完全放鬆，深入練習。材質環保天然，觸感溫潤，為您的練習增添質感。
               </p>
             </div>
           </div>
@@ -74,16 +73,15 @@ import { RouterLink } from 'vue-router'
         <div class="card border-0 mb-4">
           <img
             style="height: 300px"
-            src="https://images.unsplash.com/photo-1660756723808-d85024a7e5d4?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?q=80&w=1026&auto=format&fit=crop"
             class="card-img-top rounded-0 object-fit-cover"
-            alt="黃金葛"
+            alt="冥想與呼吸工作坊"
           />
           <div class="card-body text-center">
-            <h4>黃金葛（Golden Pothos）</h4>
+            <h4>冥想與呼吸工作坊</h4>
             <div class="d-flex justify-content-between">
               <p class="card-text text-muted mb-0">
-                最適合新手的「綠色瀑布」！黃金葛是生命力旺盛的居家良伴，翠綠與金黃交錯的葉片，讓室內空間瞬間活潑起來。無論是垂吊在窗邊，或是沿著牆面、書架攀爬，其長度可達
-                200 公分，輕鬆為您打造療癒又充滿層次的居家景觀。
+                結合陰瑜伽與正念冥想的深度體驗。學習如何運用呼吸調節神經系統，在體式中安住當下。透過引導式冥想，釋放情緒壓力，培養內在覺察力。適合想要更深入探索身心連結的練習者，讓您在忙碌生活中，找到屬於自己的寧靜時刻
               </p>
             </div>
           </div>
@@ -95,11 +93,11 @@ import { RouterLink } from 'vue-router'
     <div class="container">
       <div class="row justify-content-center py-7">
         <div class="col-md-6 text-center">
-          <h3>植感好評</h3>
+          <h3>學員分享</h3>
           <p class="my-5">
-            “第一次在這裡選購植栽，買的是琴葉榕。到貨包裝非常仔細，植物葉片完整無損，看得出來很用心照顧。放在客廳後立刻提升了空間質感，朋友來訪都說很有設計感。附上的養護說明也很清楚，照著做就能維持植栽的狀態，真的很推薦！”
+            "在靜心陰瑜伽練習了三個月，真的改變了我的生活。老師的引導非常溫柔細膩，讓我學會如何在體式中放鬆，不再與身體對抗。每次下課都覺得整個人輕盈許多，連睡眠品質都改善了。這裡的環境很舒適，音樂和香氛都讓人感到平靜，是我每週最期待的時光。"
           </p>
-          <p><small>—高雄市 黃小姐—</small></p>
+          <p><small>—台北市 林小姐—</small></p>
         </div>
       </div>
     </div>
@@ -107,23 +105,31 @@ import { RouterLink } from 'vue-router'
   <div class="container my-7">
     <div class="row">
       <div class="col-md-6">
-        <img src="../assets/images/home-1-1.png" alt="home-1" class="img-fluid" />
+        <img
+          src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=1200&auto=format&fit=crop"
+          alt="瑜伽老師指導"
+          class="img-fluid"
+        />
       </div>
       <div class="col-md-4 m-auto text-center">
-        <h4 class="mt-4">🌿 專業植栽挑選</h4>
+        <h4 class="mt-4">專業師資團隊</h4>
         <p class="text-muted">
-          我們精心挑選適合室內環境的植栽，並搭配設計感十足的盆器，讓每一株植物不只是綠意，更是空間中的擺飾亮點。
+          我們的老師均持有國際認證，擁有豐富的陰瑜伽教學經驗。每位老師都能細心觀察學員狀態，提供個別化的調整與建議，確保您在安全舒適的環境中深度練習。
         </p>
       </div>
     </div>
     <div class="row flex-row-reverse justify-content-between mt-4">
       <div class="col-md-6">
-        <img src="../assets/images/home-2-2.png" alt="home-2" class="img-fluid" />
+        <img
+          src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop"
+          alt="瑜伽練習空間"
+          class="img-fluid"
+        />
       </div>
       <div class="col-md-4 m-auto text-center">
-        <h4 class="mt-4">🌱 貼心養護指南</h4>
+        <h4 class="mt-4">舒適練習空間</h4>
         <p class="text-muted">
-          每項商品皆附上簡單易懂的照顧說明，從光照、水量到溫度，讓新手也能輕鬆維持植栽最佳狀態，享受無壓力的綠色生活。
+          精心設計的練習空間，採用溫暖的燈光、天然精油香氛，以及療癒音樂，營造最適合深度放鬆的氛圍。我們提供充足的輔具，讓每位學員都能找到最舒適的練習方式。
         </p>
       </div>
     </div>

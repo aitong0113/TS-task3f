@@ -17,7 +17,16 @@ const { cart } = storeToRefs(cartStore)
 
 const orderId = ref<string | null>(null)
 
-const form = ref({
+//定義表單資料型別
+type FormData = {
+  email: string
+  name: string
+  tel: string
+  address: string
+  message: string
+}
+
+const form = ref<FormData>({
   email: '',
   name: '',
   tel: '',
@@ -25,6 +34,7 @@ const form = ref({
   message: '',
 })
 
+//定義HTMLButtonElement或null
 const submitBtn = ref<HTMLButtonElement | null>(null)
 
 const isSubmitted = ref(false)
@@ -49,7 +59,7 @@ const handleSubmit = async () => {
 
     orderId.value = res.data.orderId
     step.value = 2
-  } catch (error) {
+  } catch {
     alert('訂單建立失敗')
   } finally {
     isSubmitting.value = false
@@ -57,8 +67,8 @@ const handleSubmit = async () => {
 }
 
 const isEmailValid = computed(() => {
-  const emailPattern = /^\w+([.-]?\w+)*@\w+([.-]?\w+)*(\.\w{2,3})+$/
-  return form.value.email && emailPattern.test(form.value.email.trim())
+  // 放寬驗證：只要有填寫即可
+  return form.value.email && form.value.email.trim() !== ''
 })
 
 const isNameValid = computed(() => {
@@ -66,8 +76,8 @@ const isNameValid = computed(() => {
 })
 
 const isPhoneValid = computed(() => {
-  const phonePattern = /^09\d{8}$/
-  return form.value.tel && phonePattern.test(form.value.tel)
+  // 放寬驗證：只要有填寫即可
+  return form.value.tel && form.value.tel.trim() !== ''
 })
 
 const isAddressValid = computed(() => {
@@ -93,7 +103,7 @@ const handleProcessPayment = async () => {
 
     await apiProcessPayment(orderId.value)
     router.push('/checkout-success')
-  } catch (error) {
+  } catch {
     alert('付款失敗')
   } finally {
     isProcessingPayment.value = false
@@ -207,7 +217,7 @@ const handleProcessPayment = async () => {
                 type="text"
                 class="form-control"
                 id="address"
-                placeholder="高雄市新興區"
+                placeholder="台北市信義區信義路100號"
               />
               <span v-if="!isAddressValid && isSubmitted" class="text-danger small mt-1">
                 請輸入正確的地址
@@ -220,7 +230,7 @@ const handleProcessPayment = async () => {
                 class="form-control"
                 rows="3"
                 id="message"
-                placeholder="六角學院，只要你不放棄，我們就不放棄你 ... "
+                placeholder="有任何需求或問題歡迎留言給我們 ..."
               ></textarea>
             </div>
             <button ref="submitBtn" type="submit" class="d-none"></button>
@@ -237,16 +247,31 @@ const handleProcessPayment = async () => {
               <RouterLink to="/cart" class="text-dark mt-md-0 mt-3"
                 ><i class="fas fa-chevron-left me-2"></i>返回</RouterLink
               >
-              <button
-                @click="handleNextStep"
-                :disabled="
-                  isSubmitting || !isEmailValid || !isNameValid || !isPhoneValid || !isAddressValid
-                "
-                type="button"
-                class="btn btn-dark py-3 px-7"
-              >
-                下一步
-              </button>
+              <div>
+                <p
+                  v-if="
+                    isSubmitted &&
+                    (!isEmailValid || !isNameValid || !isPhoneValid || !isAddressValid)
+                  "
+                  class="text-danger small mb-2"
+                >
+                  請填寫所有必填欄位
+                </p>
+                <button
+                  @click="handleNextStep"
+                  :disabled="
+                    isSubmitting ||
+                    !isEmailValid ||
+                    !isNameValid ||
+                    !isPhoneValid ||
+                    !isAddressValid
+                  "
+                  type="button"
+                  class="btn btn-dark py-3 px-7"
+                >
+                  下一步
+                </button>
+              </div>
             </template>
             <template v-else>
               <button
